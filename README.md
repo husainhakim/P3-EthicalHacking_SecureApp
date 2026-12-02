@@ -1,6 +1,6 @@
 ## P3-EthicalHacking_SecureApp
 
-Group Members :- "HUSSAIN , SARTHI , VRISHANK , HANSHIKA , CHANDAN , TANMAY "
+Group Members :- "HUSAIN , SARTHI , VRISHANK , HANSHIKA , CHANDAN , TANMAY "
 
 
 
